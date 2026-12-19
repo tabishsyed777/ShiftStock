@@ -50,3 +50,49 @@ The benchmark uses epsilon-greedy tabular Q-learning with learning rate 0.12, ex
 ## Evaluation report
 
 [Download the project report](reports/ShiftStock_Report.pdf). The verification run passed 25 tests with 100% measured statement and branch coverage. [Per-test outcomes](reports/test-results.txt) and [held-out episode returns](reports/evaluation.csv) accompany the report.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["ShiftStock"]
+    root --> n0["src/ (7 files): Core source"]
+    root --> n1["tests/ (5 files): Automated tests"]
+    root --> n2["reports/ (3 files): Evaluation"]
+    root --> n3[".github/ (1 files): GitHub Actions workflows"]
+    root --> n4["pyproject.toml: Python project config"]
+    root --> ci[".github Workflows (CI)"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `ShiftStock` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 19 |
+| **Primary Languages** | Python (7) |
+| **Tests** | Included |
+| **CI / Workflows** | GitHub Actions |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.github/` | Directory | 1 | GitHub Actions workflows and templates |
+| `reports/` | Directory | 3 | Evaluation and audit reports |
+| `src/` | Directory | 7 | Core source code |
+| `tests/` | Directory | 5 | Automated test suite |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `pyproject.toml` | File | 1 | Python project configuration and dependencies |
+| `README.md` | File | 1 | Project documentation |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install (editable)** | `pip install -e .` |
+| **Run tests** | `pytest` or `python3 -m unittest discover -s tests` |
